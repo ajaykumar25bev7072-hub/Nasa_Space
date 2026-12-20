@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="land" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#a5f3fc" stop-opacity="0.82"/>
+      <stop offset="0.55" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1d4ed8" stop-opacity="0.42"/>
+    </radialGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#land)">
+    <path d="M18 52c16-14 40-18 58-10 12 6 10 18 2 26-10 10-26 14-42 12-14-2-26-12-18-28z"/>
+    <path d="M72 98c10-6 22-2 24 8 2 12-6 26-14 36-8 10-16 20-28 18-10-2-10-16-6-28 4-12 12-26 24-34z"/>
+    <path d="M148 38c18-10 40-6 56 4 10 6 22 14 20 26-2 12-18 16-32 14-14-2-26 2-38-4-12-6-22-30-6-40z"/>
+    <path d="M150 92c18-4 36 4 42 18 6 16 0 34-10 50-10 16-22 28-38 24-14-4-18-24-14-44 4-20 4-44 20-48z"/>
+    <path d="M228 46c20-12 46-14 66-6 14 6 24 18 22 30-2 10-14 16-30 16-18 0-32 4-46-4-12-8-24-26-12-36z"/>
+    <path d="M262 110c14-6 30-2 34 10 4 14-6 28-16 38-8 8-16 14-26 10-8-4-10-18-8-30 2-12 6-22 16-28z"/>
+    <path d="M338 70c12-8 30-10 44-2 10 6 16 18 10 28-6 10-22 12-34 8-12-4-26-22-20-34z"/>
+    <path d="M356 122c10-4 22-2 30 8 6 8 4 20-4 26-8 4-20 2-28-4-8-8-10-26 2-30z"/>
+    <path d="M-18 138c10-6 22-2 24 8 2 10-6 22-16 26-8 2-16-4-18-12-2-8 2-18 10-22z"/>
+  </g>
+  <g fill="url(#cloud)" opacity="0.85">
+    <ellipse cx="80" cy="70" rx="70" ry="7"/>
+    <ellipse cx="230" cy="92" rx="88" ry="8"/>
+    <ellipse cx="350" cy="58" rx="62" ry="6"/>
+    <ellipse cx="150" cy="160" rx="96" ry="7"/>
+    <ellipse cx="320" cy="170" rx="74" ry="6"/>
+    <ellipse cx="40" cy="182" rx="54" ry="5"/>
+  </g>
+</svg>

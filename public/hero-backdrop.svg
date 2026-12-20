@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="horizon" cx="50%" cy="100%" r="70%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#050912"/>
+  <rect width="1600" height="900" fill="url(#horizon)"/>
+
+  <g stroke="#94a3b8" stroke-opacity="0.05" stroke-width="1">
+    <line x1="0" y1="150" x2="1600" y2="150"/>
+    <line x1="0" y1="300" x2="1600" y2="300"/>
+    <line x1="0" y1="450" x2="1600" y2="450"/>
+    <line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="0" y1="750" x2="1600" y2="750"/>
+    <line x1="200" y1="0" x2="200" y2="900"/>
+    <line x1="400" y1="0" x2="400" y2="900"/>
+    <line x1="600" y1="0" x2="600" y2="900"/>
+    <line x1="800" y1="0" x2="800" y2="900"/>
+    <line x1="1000" y1="0" x2="1000" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+    <line x1="1400" y1="0" x2="1400" y2="900"/>
+  </g>
+
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1">
+    <ellipse cx="800" cy="450" rx="360" ry="360"/>
+    <ellipse cx="800" cy="450" rx="520" ry="170" transform="rotate(-18 800 450)"/>
+    <ellipse cx="800" cy="450" rx="620" ry="240" transform="rotate(22 800 450)"/>
+  </g>
+
+  <g fill="#cbd5e1">
+    <circle cx="120" cy="90" r="1.2" opacity="0.6"/>
+    <circle cx="260" cy="180" r="0.9" opacity="0.4"/>
+    <circle cx="420" cy="70" r="1.4" opacity="0.55"/>
+    <circle cx="560" cy="240" r="0.8" opacity="0.35"/>
+    <circle cx="700" cy="120" r="1.1" opacity="0.5"/>
+    <circle cx="890" cy="210" r="1.5" opacity="0.5"/>
+    <circle cx="1040" cy="80" r="0.9" opacity="0.45"/>
+    <circle cx="1180" cy="170" r="1.2" opacity="0.55"/>
+    <circle cx="1320" cy="260" r="1" opacity="0.4"/>
+    <circle cx="1460" cy="110" r="1.4" opacity="0.55"/>
+    <circle cx="1510" cy="330" r="0.9" opacity="0.4"/>
+    <circle cx="80" cy="360" r="1" opacity="0.45"/>
+    <circle cx="210" cy="520" r="1.3" opacity="0.5"/>
+    <circle cx="340" cy="680" r="0.8" opacity="0.35"/>
+    <circle cx="480" cy="790" r="1.1" opacity="0.45"/>
+    <circle cx="620" cy="620" r="1" opacity="0.4"/>
+    <circle cx="780" cy="740" r="1.3" opacity="0.5"/>
+    <circle cx="940" cy="820" r="0.9" opacity="0.4"/>
+    <circle cx="1080" cy="640" r="1.2" opacity="0.5"/>
+    <circle cx="1240" cy="760" r="1" opacity="0.4"/>
+    <circle cx="1380" cy="590" r="1.4" opacity="0.5"/>
+    <circle cx="1480" cy="480" r="0.8" opacity="0.35"/>
+    <circle cx="640" cy="380" r="0.8" opacity="0.3"/>
+    <circle cx="980" cy="430" r="1" opacity="0.35"/>
+    <circle cx="60" cy="700" r="1.1" opacity="0.4"/>
+    <circle cx="1560" cy="700" r="1.2" opacity="0.45"/>
+  </g>
+
+  <g fill="none" stroke="#f97316" stroke-opacity="0.5" stroke-width="2">
+    <circle cx="1290" cy="170" r="4"/>
+    <circle cx="290" cy="650" r="3"/>
+  </g>
+</svg>

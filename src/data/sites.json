@@ -1,0 +1,660 @@
+{
+  "sites": [
+    {
+      "id": "atacama",
+      "name": "Atacama Desert, Chile",
+      "coords": [
+        -24.5,
+        -69.25
+      ],
+      "description": "Hyper-arid desert with sulfate-rich, Mars-like soil and near-zero rainfall.",
+      "moon": {
+        "terrainFidelity": 0.7,
+        "aridityIndex": 0.9,
+        "thermalExtremes": 0.75,
+        "isolationIndex": 0.8,
+        "lithologyMatch": 0.8,
+        "radiationEnvironment": 0.8,
+        "regolithProperties": 0.7,
+        "volatileResources": 0.2
+      },
+      "mars": {
+        "terrainFidelity": 0.82,
+        "aridityIndex": 0.97,
+        "thermalExtremes": 0.72,
+        "isolationIndex": 0.85,
+        "lithologyMatch": 0.9,
+        "radiationEnvironment": 0.85,
+        "regolithProperties": 0.78,
+        "volatileResources": 0.25
+      },
+      "dataQuality": 0.85,
+      "scientificReferences": [
+        "Azua-Bustos et al., Frontiers in Astronomy and Space Sciences, 2022",
+        "NASA Astrobiology Institute 2023",
+        "USGS Astrogeology Science Center"
+      ],
+      "missionHistory": [
+        "NASA Desert RATS field tests",
+        "ESA ExoMars rover trials",
+        "ARADS drilling campaigns"
+      ],
+      "keyFeatures": [
+        "Hyper-arid core (<2 mm/yr precipitation)",
+        "Sulfate-rich regolith",
+        "High UV flux",
+        "Nitrate deposits"
+      ],
+      "limitations": [
+        "Higher atmospheric pressure than Mars",
+        "No impact-crater geology",
+        "Residual biological contamination risk"
+      ],
+      "sources": [
+        "NASA Astrobiology 2023",
+        "USGS"
+      ],
+      "elevation": 2400
+    },
+    {
+      "id": "dry-valleys",
+      "name": "McMurdo Dry Valleys, Antarctica",
+      "coords": [
+        -77.5,
+        162
+      ],
+      "description": "Cold desert with permafrost polygons and glacial deposits resembling Martian regolith.",
+      "moon": {
+        "terrainFidelity": 0.72,
+        "aridityIndex": 0.85,
+        "thermalExtremes": 0.95,
+        "isolationIndex": 0.98,
+        "lithologyMatch": 0.68,
+        "radiationEnvironment": 0.88,
+        "regolithProperties": 0.65,
+        "volatileResources": 0.85
+      },
+      "mars": {
+        "terrainFidelity": 0.85,
+        "aridityIndex": 0.88,
+        "thermalExtremes": 0.95,
+        "isolationIndex": 0.97,
+        "lithologyMatch": 0.85,
+        "radiationEnvironment": 0.82,
+        "regolithProperties": 0.72,
+        "volatileResources": 0.9
+      },
+      "dataQuality": 0.9,
+      "scientificReferences": [
+        "Doran et al., Journal of Geophysical Research, 2002",
+        "NSF LTER McMurdo Dry Valleys",
+        "NASA ARC cold-desert analog studies"
+      ],
+      "missionHistory": [
+        "NASA ANSMET meteorite recovery",
+        "MSL Curiosity analog studies",
+        "NSF LTER long-term monitoring"
+      ],
+      "keyFeatures": [
+        "Permafrost polygons",
+        "Brine films",
+        "Katabatic winds",
+        "Glacial deposits"
+      ],
+      "limitations": [
+        "Earth magnetosphere shields radiation",
+        "Higher pressure than Mars",
+        "Seasonal liquid water"
+      ],
+      "sources": [
+        "NASA ARC",
+        "NSF LTER"
+      ],
+      "elevation": 800
+    },
+    {
+      "id": "devon-island",
+      "name": "Devon Island, Canada",
+      "coords": [
+        75.35,
+        -89.85
+      ],
+      "description": "Haughton impact crater in polar desert; primary Mars analogue for geology and crew trials.",
+      "moon": {
+        "terrainFidelity": 0.9,
+        "aridityIndex": 0.7,
+        "thermalExtremes": 0.92,
+        "isolationIndex": 0.95,
+        "lithologyMatch": 0.88,
+        "radiationEnvironment": 0.9,
+        "regolithProperties": 0.82,
+        "volatileResources": 0.7
+      },
+      "mars": {
+        "terrainFidelity": 0.9,
+        "aridityIndex": 0.75,
+        "thermalExtremes": 0.93,
+        "isolationIndex": 0.96,
+        "lithologyMatch": 0.92,
+        "radiationEnvironment": 0.88,
+        "regolithProperties": 0.85,
+        "volatileResources": 0.75
+      },
+      "dataQuality": 0.95,
+      "scientificReferences": [
+        "Lee et al., Haughton-Mars Project, NASA NTRS 20130012984",
+        "NASA Science Planetary Analogs, 2021",
+        "Cockell et al., Icarus, 2001"
+      ],
+      "missionHistory": [
+        "NASA Haughton-Mars Project (HMP) 1997-present",
+        "NASA Desert RATS 2010",
+        "CSA field trials"
+      ],
+      "keyFeatures": [
+        "Haughton impact structure (23 km)",
+        "Impact breccia and melt rocks",
+        "Polar desert",
+        "Permafrost"
+      ],
+      "limitations": [
+        "Seasonal accessibility only",
+        "Logistics by aircraft only",
+        "Short field season"
+      ],
+      "sources": [
+        "NASA Haughton-Mars Project",
+        "CSA"
+      ],
+      "elevation": 400
+    },
+    {
+      "id": "rio-tinto",
+      "name": "Rio Tinto, Spain",
+      "coords": [
+        37.7,
+        -6.55
+      ],
+      "description": "Acidic, iron-rich river system hosting extremophiles; mineralogy analog to Meridiani Planum.",
+      "moon": {
+        "terrainFidelity": 0.4,
+        "aridityIndex": 0.55,
+        "thermalExtremes": 0.5,
+        "isolationIndex": 0.55,
+        "lithologyMatch": 0.6,
+        "radiationEnvironment": 0.45,
+        "regolithProperties": 0.45,
+        "volatileResources": 0.4
+      },
+      "mars": {
+        "terrainFidelity": 0.55,
+        "aridityIndex": 0.6,
+        "thermalExtremes": 0.5,
+        "isolationIndex": 0.6,
+        "lithologyMatch": 0.88,
+        "radiationEnvironment": 0.5,
+        "regolithProperties": 0.6,
+        "volatileResources": 0.55
+      },
+      "dataQuality": 0.8,
+      "scientificReferences": [
+        "Fernandez-Remolar et al., Earth and Planetary Science Letters, 2005",
+        "Amils et al., Icarus, 2014",
+        "CAB INTA"
+      ],
+      "missionHistory": [
+        "ESA/INTA Rio Tinto analog campaigns",
+        "NASA Astrobiology Institute field studies"
+      ],
+      "keyFeatures": [
+        "Acidic (pH 1-3) iron-rich waters",
+        "Extremophile communities",
+        "Jarosite and hematite"
+      ],
+      "limitations": [
+        "Temperate climate unlike Mars",
+        "High biological activity",
+        "Not arid"
+      ],
+      "sources": [
+        "NASA Astrobiology",
+        "CAB INTA"
+      ],
+      "elevation": 90
+    },
+    {
+      "id": "mojave",
+      "name": "Mojave Desert, USA",
+      "coords": [
+        35,
+        -116.5
+      ],
+      "description": "Basaltic lava fields and dry lake beds used for rover field testing.",
+      "moon": {
+        "terrainFidelity": 0.72,
+        "aridityIndex": 0.82,
+        "thermalExtremes": 0.7,
+        "isolationIndex": 0.55,
+        "lithologyMatch": 0.62,
+        "radiationEnvironment": 0.55,
+        "regolithProperties": 0.82,
+        "volatileResources": 0.35
+      },
+      "mars": {
+        "terrainFidelity": 0.75,
+        "aridityIndex": 0.85,
+        "thermalExtremes": 0.7,
+        "isolationIndex": 0.55,
+        "lithologyMatch": 0.7,
+        "radiationEnvironment": 0.6,
+        "regolithProperties": 0.78,
+        "volatileResources": 0.4
+      },
+      "dataQuality": 0.85,
+      "scientificReferences": [
+        "NASA JPL rover field-test reports",
+        "USGS Mojave Desert geology",
+        "NASA Desert RATS"
+      ],
+      "missionHistory": [
+        "NASA JPL rover mobility tests",
+        "MSL surface-operations rehearsals",
+        "Desert RATS 2009-2011"
+      ],
+      "keyFeatures": [
+        "Basaltic lava fields",
+        "Dry lake beds (playas)",
+        "Alluvial fans"
+      ],
+      "limitations": [
+        "Moderate isolation",
+        "Biological soil crusts",
+        "Higher atmospheric pressure"
+      ],
+      "sources": [
+        "NASA JPL",
+        "USGS"
+      ],
+      "elevation": 900
+    },
+    {
+      "id": "death-valley",
+      "name": "Death Valley, USA",
+      "coords": [
+        36.25,
+        -116.85
+      ],
+      "description": "Extreme heat and salt pans; analog for Mars thermal and evaporite conditions.",
+      "moon": {
+        "terrainFidelity": 0.62,
+        "aridityIndex": 0.88,
+        "thermalExtremes": 0.95,
+        "isolationIndex": 0.5,
+        "lithologyMatch": 0.55,
+        "radiationEnvironment": 0.55,
+        "regolithProperties": 0.5,
+        "volatileResources": 0.25
+      },
+      "mars": {
+        "terrainFidelity": 0.66,
+        "aridityIndex": 0.9,
+        "thermalExtremes": 0.92,
+        "isolationIndex": 0.5,
+        "lithologyMatch": 0.68,
+        "radiationEnvironment": 0.6,
+        "regolithProperties": 0.55,
+        "volatileResources": 0.3
+      },
+      "dataQuality": 0.8,
+      "scientificReferences": [
+        "USGS Death Valley geologic map",
+        "NPS resource studies",
+        "NASA thermal-analog campaigns"
+      ],
+      "missionHistory": [
+        "USGS field studies",
+        "NASA thermal and evaporite analog campaigns"
+      ],
+      "keyFeatures": [
+        "Extreme thermal range",
+        "Salt pans and evaporites",
+        "Alluvial fans"
+      ],
+      "limitations": [
+        "Summer temperatures exceed Mars maxima",
+        "Tourist accessibility",
+        "Low isolation"
+      ],
+      "sources": [
+        "USGS",
+        "NPS"
+      ],
+      "elevation": -86
+    },
+    {
+      "id": "namib",
+      "name": "Namib Desert, Namibia",
+      "coords": [
+        -24.75,
+        15.3
+      ],
+      "description": "Oldest desert on Earth; gravel plains and dunes mirror Martian aeolian features.",
+      "moon": {
+        "terrainFidelity": 0.66,
+        "aridityIndex": 0.9,
+        "thermalExtremes": 0.72,
+        "isolationIndex": 0.7,
+        "lithologyMatch": 0.6,
+        "radiationEnvironment": 0.6,
+        "regolithProperties": 0.58,
+        "volatileResources": 0.3
+      },
+      "mars": {
+        "terrainFidelity": 0.74,
+        "aridityIndex": 0.92,
+        "thermalExtremes": 0.7,
+        "isolationIndex": 0.75,
+        "lithologyMatch": 0.7,
+        "radiationEnvironment": 0.65,
+        "regolithProperties": 0.62,
+        "volatileResources": 0.35
+      },
+      "dataQuality": 0.75,
+      "scientificReferences": [
+        "NASA Earth Observatory Namib studies",
+        "ESA aeolian analog campaigns",
+        "Lancaster, Geomorphology, 1989"
+      ],
+      "missionHistory": [
+        "ESA ExoMars aeolian studies",
+        "NASA Earth Observatory campaigns"
+      ],
+      "keyFeatures": [
+        "Oldest desert (~55 Myr)",
+        "Gravel plains and dunes",
+        "Fog-driven moisture"
+      ],
+      "limitations": [
+        "Coastal fog supplies moisture",
+        "Moderate isolation",
+        "Biological crusts in fog zones"
+      ],
+      "sources": [
+        "NASA Earth Observatory",
+        "ESA"
+      ],
+      "elevation": 300
+    },
+    {
+      "id": "lanzarote",
+      "name": "Lanzarote, Canary Islands",
+      "coords": [
+        29.04,
+        -13.63
+      ],
+      "description": "Basaltic volcanic terrain used in ESA PANGAEA astronaut geology training.",
+      "moon": {
+        "terrainFidelity": 0.9,
+        "aridityIndex": 0.78,
+        "thermalExtremes": 0.55,
+        "isolationIndex": 0.4,
+        "lithologyMatch": 0.85,
+        "radiationEnvironment": 0.5,
+        "regolithProperties": 0.88,
+        "volatileResources": 0.4
+      },
+      "mars": {
+        "terrainFidelity": 0.7,
+        "aridityIndex": 0.8,
+        "thermalExtremes": 0.55,
+        "isolationIndex": 0.4,
+        "lithologyMatch": 0.72,
+        "radiationEnvironment": 0.55,
+        "regolithProperties": 0.82,
+        "volatileResources": 0.45
+      },
+      "dataQuality": 0.85,
+      "scientificReferences": [
+        "ESA PANGAEA programme (2016-2024)",
+        "Sauro et al., Acta Astronautica, 2020",
+        "CAB INTA"
+      ],
+      "missionHistory": [
+        "ESA PANGAEA 2016-2024",
+        "NASA HULC camera tests",
+        "ESA astronaut geology training"
+      ],
+      "keyFeatures": [
+        "Basaltic volcanic terrain",
+        "Lava tubes",
+        "Anorthosite-like outcrops"
+      ],
+      "limitations": [
+        "Temperate island climate",
+        "Vegetation cover",
+        "Low isolation"
+      ],
+      "sources": [
+        "ESA PANGAEA",
+        "CAB INTA"
+      ],
+      "elevation": 300
+    },
+    {
+      "id": "askja",
+      "name": "Askja Caldera, Iceland",
+      "coords": [
+        65.03,
+        -16.75
+      ],
+      "description": "Basaltic caldera and tephra plains; Apollo 11 crew trained in nearby lunar-like lava fields.",
+      "moon": {
+        "terrainFidelity": 0.88,
+        "aridityIndex": 0.5,
+        "thermalExtremes": 0.7,
+        "isolationIndex": 0.75,
+        "lithologyMatch": 0.82,
+        "radiationEnvironment": 0.55,
+        "regolithProperties": 0.9,
+        "volatileResources": 0.5
+      },
+      "mars": {
+        "terrainFidelity": 0.72,
+        "aridityIndex": 0.5,
+        "thermalExtremes": 0.72,
+        "isolationIndex": 0.78,
+        "lithologyMatch": 0.7,
+        "radiationEnvironment": 0.6,
+        "regolithProperties": 0.85,
+        "volatileResources": 0.55
+      },
+      "dataQuality": 0.8,
+      "scientificReferences": [
+        "NASA History Office Apollo training records",
+        "USGS Iceland geology",
+        "Gudmundsson et al., Jokull, 2012"
+      ],
+      "missionHistory": [
+        "Apollo 11 crew geology training (1969)",
+        "NASA-USGS Iceland campaigns"
+      ],
+      "keyFeatures": [
+        "Basaltic caldera",
+        "Tephra plains",
+        "Lunar-like lava fields"
+      ],
+      "limitations": [
+        "Glacial moisture",
+        "Moderate accessibility",
+        "Vegetation in lowlands"
+      ],
+      "sources": [
+        "NASA History Office",
+        "USGS Iceland"
+      ],
+      "elevation": 1050
+    },
+    {
+      "id": "mauna-kea",
+      "name": "Mauna Kea, Hawaii",
+      "coords": [
+        19.82,
+        -155.47
+      ],
+      "description": "Cinder cones and fine-grained ash used in Apollo geological field training.",
+      "moon": {
+        "terrainFidelity": 0.85,
+        "aridityIndex": 0.6,
+        "thermalExtremes": 0.6,
+        "isolationIndex": 0.55,
+        "lithologyMatch": 0.8,
+        "radiationEnvironment": 0.7,
+        "regolithProperties": 0.85,
+        "volatileResources": 0.4
+      },
+      "mars": {
+        "terrainFidelity": 0.7,
+        "aridityIndex": 0.6,
+        "thermalExtremes": 0.6,
+        "isolationIndex": 0.55,
+        "lithologyMatch": 0.68,
+        "radiationEnvironment": 0.75,
+        "regolithProperties": 0.78,
+        "volatileResources": 0.45
+      },
+      "dataQuality": 0.85,
+      "scientificReferences": [
+        "NASA Apollo geological training records",
+        "USGS Mauna Kea geology",
+        "ISRU analog test reports"
+      ],
+      "missionHistory": [
+        "Apollo geological field training",
+        "NASA ISRU analog tests"
+      ],
+      "keyFeatures": [
+        "Cinder cones",
+        "Fine-grained ash",
+        "High altitude (4200 m)"
+      ],
+      "limitations": [
+        "Tropical climate",
+        "Vegetation cover",
+        "Road accessibility"
+      ],
+      "sources": [
+        "NASA Apollo Training",
+        "USGS"
+      ],
+      "elevation": 4200
+    },
+    {
+      "id": "pilbara",
+      "name": "Pilbara, Australia",
+      "coords": [
+        -22.5,
+        118.5
+      ],
+      "description": "Ancient stromatolite-bearing rocks matched to Mars 2020 sample targets.",
+      "moon": {
+        "terrainFidelity": 0.45,
+        "aridityIndex": 0.8,
+        "thermalExtremes": 0.65,
+        "isolationIndex": 0.8,
+        "lithologyMatch": 0.6,
+        "radiationEnvironment": 0.55,
+        "regolithProperties": 0.55,
+        "volatileResources": 0.4
+      },
+      "mars": {
+        "terrainFidelity": 0.58,
+        "aridityIndex": 0.85,
+        "thermalExtremes": 0.68,
+        "isolationIndex": 0.85,
+        "lithologyMatch": 0.88,
+        "radiationEnvironment": 0.6,
+        "regolithProperties": 0.7,
+        "volatileResources": 0.45
+      },
+      "dataQuality": 0.8,
+      "scientificReferences": [
+        "NASA Mars 2020 sample-analog studies",
+        "CSIRO Pilbara field reports",
+        "Allwood et al., Nature, 2006"
+      ],
+      "missionHistory": [
+        "NASA Mars 2020 analog studies",
+        "CSIRO astrobiology field campaigns"
+      ],
+      "keyFeatures": [
+        "Ancient stromatolites (3.5 Ga)",
+        "Banded iron formations",
+        "Arid craton"
+      ],
+      "limitations": [
+        "Tropical seasonality",
+        "Biological activity",
+        "Remote logistics"
+      ],
+      "sources": [
+        "NASA Mars 2020",
+        "CSIRO"
+      ],
+      "elevation": 400
+    },
+    {
+      "id": "mono-lake",
+      "name": "Mono Lake, California",
+      "coords": [
+        38,
+        -119
+      ],
+      "description": "Alkaline lake with tufa towers; analog for ancient Martian lacustrine sediments.",
+      "moon": {
+        "terrainFidelity": 0.4,
+        "aridityIndex": 0.6,
+        "thermalExtremes": 0.55,
+        "isolationIndex": 0.5,
+        "lithologyMatch": 0.5,
+        "radiationEnvironment": 0.45,
+        "regolithProperties": 0.45,
+        "volatileResources": 0.5
+      },
+      "mars": {
+        "terrainFidelity": 0.5,
+        "aridityIndex": 0.65,
+        "thermalExtremes": 0.55,
+        "isolationIndex": 0.5,
+        "lithologyMatch": 0.82,
+        "radiationEnvironment": 0.5,
+        "regolithProperties": 0.55,
+        "volatileResources": 0.6
+      },
+      "dataQuality": 0.75,
+      "scientificReferences": [
+        "NASA Astrobiology Institute",
+        "USGS Mono Basin studies",
+        "Oehler et al., Astrobiology, 2010"
+      ],
+      "missionHistory": [
+        "NASA Astrobiology Institute field studies",
+        "Mars analog lacustrine research"
+      ],
+      "keyFeatures": [
+        "Alkaline lake",
+        "Tufa towers",
+        "Carbonate deposits"
+      ],
+      "limitations": [
+        "Wet environment",
+        "Low isolation",
+        "High biological productivity"
+      ],
+      "sources": [
+        "NASA Astrobiology",
+        "USGS"
+      ],
+      "elevation": 1945
+    }
+  ]
+}
